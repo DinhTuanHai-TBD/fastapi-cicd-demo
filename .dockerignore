@@ -1,0 +1,16 @@
+# Python environments and generated files
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Source control and CI configuration
+.git/
+.github/
+
+# Local configuration and documentation
+.env
+README.md
+
+# Local test source is not needed in the runtime image
+tests/
